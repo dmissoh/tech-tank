@@ -6,7 +6,8 @@ data-osint,,Data & OSINT,,Tools for open-source intelligence and real-time data 
 diagramming-architecture,,Diagramming & Architecture,,Tools for creating software architecture diagrams and visualizations.,platform-infra
 databases-vector-stores,,Databases & Vector Stores,,Specialized databases for AI applications and vector storage.,runtime-stack
 developer-tools-cli,,Developer Tools & CLI,,Command-line tools and utilities for developers.,platform-infra
-finance-trading,,Finance & Trading,,AI-powered financial tools and trading platforms.,domains
+developer-utilities,,Developer Utilities,,Developer utilities for enhanced productivity and code quality.,platform-infra
+finance-trading,,Finance & Trading,,,domains
 legal-compliance,,Legal & Compliance,,AI tools and agent skills specialized for legal professionals and compliance workflows.,domains
 llm-apis-routing,,LLM APIs & Routing,,"Tools for managing, routing, and optimizing LLM API calls.",runtime-stack
 infrastructure-eventing,,Infrastructure & Eventing,,"Distributed messaging, event meshes, and backend infrastructure for AI systems.",runtime-stack
