@@ -1,0 +1,16 @@
+{
+  "opencode.project_review": {
+    "last_action": "none",
+    "last_checked_at": "2026-08-10T05:16:48.128134Z",
+    "last_input_digest": "sha256:empty",
+    "last_success_at": "2026-08-10T05:16:48.128134Z",
+    "output_file": "/home/yawo/code/tech-tank/.memsearch/PROJECT.md"
+  },
+  "opencode.user_profile": {
+    "last_action": "none",
+    "last_checked_at": "2026-08-10T05:16:55.323398Z",
+    "last_input_digest": "sha256:empty",
+    "last_success_at": "2026-08-10T05:16:55.323398Z",
+    "output_file": "/home/yawo/code/tech-tank/.memsearch/USER.md"
+  }
+}
